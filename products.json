@@ -2,49 +2,49 @@
     {
         "id": 1,
         "name": "Double Chicken Burger",
-        "price": "$3",
+        "price": "Rs.100",
         "image": "images/burger.png"
     },
     {
         "id": 2,
         "name": "Veggie Pizza",
-        "price": "$3.5",
+        "price": "Rs.150",
         "image": "images/pizza.png"
     },
     {
         "id": 3,
         "name": "Fried Chicken",
-        "price": "$7",
+        "price": "Rs.200",
         "image": "images/fried-chicken.png"
     },
     {
         "id": 4,
         "name": "Chicken Roll",
-        "price": "$1.5",
+        "price": "Rs.80",
         "image": "images/chicken-roll.png"
     },
     {
         "id": 5,
-        "name": "Sub Sandwich",
-        "price": "$3",
-        "image": "images/sandwich.png"
+        "name": "  Samosa",
+        "price": "Rs.15",
+        "image": "images/Samosa.png"
     },
     {
         "id": 6,
-        "name": "Chicken Lasagna",
-        "price": "$10",
-        "image": "images/lasagna.png"
+        "name": " Chicken Biryani",
+        "price": "RS.150",
+        "image": "images/chickenbiryani.png"
     },
     {
         "id": 7,
-        "name": "Italian Spaghetti",
-        "price": "$4",
+        "name": "Egg Chicken ChowMein",
+        "price": "Rs.70",
         "image": "images/spaghetti.png"
     },
     {
         "id": 8,
-        "name": "Spring Roll",
-        "price": "$3",
-        "image": "images/spring-roll.png"
+        "name": "Veg Biryani",
+        "price": "Rs.120",
+        "image": "images/veg biryani.png"
     }
 ]

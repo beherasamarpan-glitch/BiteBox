@@ -65,7 +65,10 @@ img {
     height: auto;
     margin: auto;
     display: block;
+    
 }
+
+
 
 .p-top {
     padding-top: 10rem;
@@ -223,6 +226,7 @@ p {
 
 h5 {
     font-size: 1.2rem;
+    margin-top: 2rem;
     letter-spacing: .2rem;
     text-transform: uppercase;
     color: red;
